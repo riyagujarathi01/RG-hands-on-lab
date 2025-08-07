@@ -1,0 +1,95 @@
+fileVersion: 1
+id: 74f9155c-e981-4548-9305-910957f5f15c
+name: STG_NATION
+operation:
+  config:
+    insertStrategy: INSERT
+    postSQL: ""
+    preSQL: ""
+    testsEnabled: true
+    truncateBefore: true
+  database: ""
+  deployEnabled: true
+  description: Nation data as defined by TPC-H
+  isMultisource: false
+  locationName: TARGET
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 6c2e23ad-2025-481f-96a0-12a7e3763c81
+          stepCounter: 74f9155c-e981-4548-9305-910957f5f15c
+        config: {}
+        dataType: NUMBER(38,0)
+        description: ""
+        name: N_NATIONKEY
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 1e9d4510-e24e-447c-acb8-8b8f440aa8a4
+                stepCounter: 4a16ee96-b82b-4f25-90ba-351f123d831b
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: ba13a3a3-5548-4ee1-bfbc-4576ab7fd2f4
+          stepCounter: 74f9155c-e981-4548-9305-910957f5f15c
+        config: {}
+        dataType: VARCHAR(25)
+        description: ""
+        name: N_NAME
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 578af103-9bd2-41c8-adf6-1204d165463c
+                stepCounter: 4a16ee96-b82b-4f25-90ba-351f123d831b
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 24f7b5fb-7f5c-462d-bb99-7bf366e7f885
+          stepCounter: 74f9155c-e981-4548-9305-910957f5f15c
+        config: {}
+        dataType: NUMBER(38,0)
+        description: ""
+        name: N_REGIONKEY
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: fa387234-fadc-4c22-911b-9a76c00d4751
+                stepCounter: 4a16ee96-b82b-4f25-90ba-351f123d831b
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: a71c1b0a-e63c-4c88-b1ab-4731a033939c
+          stepCounter: 74f9155c-e981-4548-9305-910957f5f15c
+        config: {}
+        dataType: VARCHAR(152)
+        description: ""
+        name: N_COMMENT
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 67c35552-d3a6-48a8-ab92-3bad30632cc5
+                stepCounter: 4a16ee96-b82b-4f25-90ba-351f123d831b
+            transform: ""
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases: {}
+        customSQL:
+          customSQL: ""
+        dependencies:
+          - locationName: SRC
+            nodeName: NATION
+        join:
+          joinCondition: FROM {{ ref('SRC', 'NATION') }} "NATION"
+        name: STG_NATION
+        noLinkRefs: []
+  name: STG_NATION
+  overrideSQL: false
+  schema: ""
+  sqlType: Stage
+  type: sql
+  version: 1
+type: Node
