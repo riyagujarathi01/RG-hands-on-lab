@@ -6,6 +6,6 @@ mappingDefinitions:
     schema: TPCH_SF1
   TARGET:
     database: RG
-    schema: WORKPROD
+    schema: WORKDEV
 name: Production
 type: Environment
