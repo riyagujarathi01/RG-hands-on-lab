@@ -6,6 +6,6 @@ mappingDefinitions:
     schema: TPCH_SF1
   TARGET:
     database: RG
-    schema: WORKDEV
+    schema: WORKTEST
 name: Testing
 type: Environment
